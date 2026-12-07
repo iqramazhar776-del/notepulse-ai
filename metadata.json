@@ -1,0 +1,7 @@
+{
+  "name": "NotePulse AI",
+  "description": "International-grade AI Meeting Notes Taker inspired by Linear, Notion, and Granola with live recording, audio transcription, structured AI analysis, action items, and multi-language support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
